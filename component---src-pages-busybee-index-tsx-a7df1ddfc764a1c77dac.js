@@ -1,0 +1,2 @@
+"use strict";(self.webpackChunkslap_kommerce_web=self.webpackChunkslap_kommerce_web||[]).push([[410],{3691:function(e,l,a){a.r(l);var u=a(7294),c=a(5912);l.default=()=>u.createElement(c.default,null)}}]);
+//# sourceMappingURL=component---src-pages-busybee-index-tsx-a7df1ddfc764a1c77dac.js.map

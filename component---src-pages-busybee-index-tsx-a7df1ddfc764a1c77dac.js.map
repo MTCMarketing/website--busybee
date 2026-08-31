@@ -1,0 +1,1 @@
+{"version":3,"file":"component---src-pages-busybee-index-tsx-a7df1ddfc764a1c77dac.js","mappings":"0JAEA,cAAqBA,EAAAA,cAACC,EAAAA,QAAO,K","sources":["webpack://slap-kommerce-web/./src/pages/busybee/index.tsx"],"sourcesContent":["import React from \"react\";\nimport BusyBee from \"./BusyBee\";\nexport default () => <BusyBee/>\n\n\n"],"names":["React","BusyBee"],"sourceRoot":""}
